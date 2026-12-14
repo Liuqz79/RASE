@@ -83,12 +83,16 @@ For each subset:
 If you find this work or dataset useful in your research, please consider citing our work.
 
 ```bibtex
-@article{RASE,
-  title   = {RASE},
-  author  = {},
-  journal = {},
-  year    = {}
-}
+@ARTICLE{11770008,
+  author={Liu, Quanzeng and He, Jingfei and Nan, Zihan and Du, Haolin and Ren, Ziqian and Liu, Hualin},
+  journal={IEEE Transactions on Circuits and Systems for Video Technology}, 
+  title={Mining Complementary Semantics for Cross-View Geo-Localization: Second-Order Covariance Aggregation with Adversarial Soft Erasing}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  keywords={Modeling;Educational institutions;Location awareness;Drones;Satellites;Training;Technology;Autonomous aerial vehicles;Testing;Computers;Cross-view geo-localization;Adversarial soft erasing;RiC aggregator;Complementary semantics},
+  doi={10.1109/TCSVT.2026.3749023}}
 ```
 
 ## Acknowledgement

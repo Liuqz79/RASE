@@ -91,7 +91,7 @@ If you find this work or dataset useful in your research, please consider citing
   volume={},
   number={},
   pages={1-1},
-  keywords={Modeling;Educational institutions;Location awareness;Drones;Satellites;Training;Technology;Autonomous aerial vehicles;Testing;Computers;Cross-view geo-localization;Adversarial soft erasing;RiC aggregator;Complementary semantics},
+  keywords={Cross-view geo-localization;Adversarial soft erasing;RiC aggregator;Complementary semantics},
   doi={10.1109/TCSVT.2026.3749023}}
 ```
 
